@@ -3,20 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>هاكاثون البيانات والذكاء الاصطناعي | جامعة بغداد & وزارة الشباب والرياضة</title>
+  <title>تحدي الكشف الذكي عن الاحتيال المالي | كلية الذكاء الاصطناعي - جامعة بغداد</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-dark: #070510;
-      --bg-card: rgba(18, 13, 36, 0.72);
-      --border-glow: rgba(139, 92, 246, 0.35);
-      --purple-primary: #8b5cf6;
-      --purple-vivid: #a855f7;
-      --purple-deep: #4c1d95;
-      --accent-cyan: #c084fc;
-      --text-white: #ffffff;
+      --bg-dark: #030712;
+      --bg-panel: rgba(10, 18, 36, 0.82);
+      --border-cyber: rgba(6, 182, 212, 0.35);
+      --cyan-primary: #06b6d4;
+      --emerald-accent: #10b981;
+      --blue-glow: #3b82f6;
+      --text-white: #f8fafc;
       --text-muted: #cbd5e1;
       --text-dim: #94a3b8;
     }
@@ -35,20 +34,21 @@
       overflow-x: hidden;
       line-height: 1.7;
       background-image:
-        radial-gradient(circle at 15% 15%, rgba(139, 92, 246, 0.22), transparent 38%),
-        radial-gradient(circle at 85% 25%, rgba(168, 85, 247, 0.18), transparent 42%),
-        radial-gradient(circle at 50% 85%, rgba(76, 29, 149, 0.25), transparent 50%);
+        radial-gradient(circle at 12% 18%, rgba(6, 182, 212, 0.18), transparent 40%),
+        radial-gradient(circle at 88% 22%, rgba(16, 185, 129, 0.15), transparent 42%),
+        radial-gradient(circle at 50% 90%, rgba(30, 58, 138, 0.25), transparent 55%);
     }
 
+    /* Cyber Security Matrix Grid */
     .cyber-grid {
       position: fixed;
       inset: 0;
-      background-size: 46px 46px;
+      background-size: 44px 44px;
       background-image:
-        linear-gradient(to right, rgba(139, 92, 246, 0.06) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(139, 92, 246, 0.06) 1px, transparent 1px);
-      mask-image: radial-gradient(ellipse at center, black 45%, transparent 90%);
-      -webkit-mask-image: radial-gradient(ellipse at center, black 45%, transparent 90%);
+        linear-gradient(to right, rgba(6, 182, 212, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(16, 185, 129, 0.05) 1px, transparent 1px);
+      mask-image: radial-gradient(ellipse at center, black 50%, transparent 92%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 50%, transparent 92%);
       pointer-events: none;
       z-index: 0;
     }
@@ -56,23 +56,23 @@
     .container {
       position: relative;
       z-index: 1;
-      max-width: 1240px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 24px 20px 60px;
     }
 
-    /* Top Header with Enlarged & Balanced Logos */
+    /* Top Header with Exact Logo Placement */
     header.top-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 20px;
-      background: rgba(13, 10, 28, 0.88);
-      border: 1px solid var(--border-glow);
-      backdrop-filter: blur(14px);
+      background: rgba(7, 13, 27, 0.9);
+      border: 1px solid var(--border-cyber);
+      backdrop-filter: blur(16px);
       border-radius: 22px;
       padding: 18px 28px;
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 45px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.07);
       margin-bottom: 42px;
     }
 
@@ -93,15 +93,14 @@
       text-align: left;
     }
 
-    /* Enlarged Logo Container */
     .logo-frame {
       width: 96px;
       height: 96px;
       background: #ffffff;
       border-radius: 18px;
       padding: 4px;
-      border: 2.5px solid rgba(168, 85, 247, 0.75);
-      box-shadow: 0 0 25px rgba(139, 92, 246, 0.42);
+      border: 2.5px solid rgba(6, 182, 212, 0.75);
+      box-shadow: 0 0 25px rgba(6, 182, 212, 0.35);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -112,7 +111,7 @@
 
     .logo-frame:hover {
       transform: scale(1.05);
-      box-shadow: 0 0 32px rgba(168, 85, 247, 0.7);
+      box-shadow: 0 0 32px rgba(16, 185, 129, 0.6);
     }
 
     .logo-frame img {
@@ -121,7 +120,6 @@
       object-fit: contain;
     }
 
-    /* Extra zoom for Ministry of Youth & Sports logo to eliminate inner white padding */
     .logo-frame img.ministry-zoom {
       transform: scale(1.24);
     }
@@ -136,7 +134,7 @@
 
     .org-text span {
       font-size: 0.88rem;
-      color: var(--accent-cyan);
+      color: #38bdf8;
       display: block;
       font-weight: 700;
     }
@@ -145,42 +143,43 @@
       text-align: center;
       padding: 8px 18px;
       border-radius: 999px;
-      background: rgba(139, 92, 246, 0.16);
-      border: 1px solid rgba(168, 85, 247, 0.45);
+      background: rgba(6, 182, 212, 0.14);
+      border: 1px solid rgba(6, 182, 212, 0.45);
       font-family: 'Space Grotesk', 'Cairo', sans-serif;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 700;
-      color: #e9d5ff;
+      color: #a5f3fc;
       white-space: nowrap;
+      letter-spacing: 0.5px;
     }
 
     /* Hero Section */
     .hero {
       text-align: center;
-      max-width: 850px;
-      margin: 0 auto 48px;
+      max-width: 880px;
+      margin: 0 auto 40px;
     }
 
     .hero-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
       padding: 6px 18px;
       border-radius: 999px;
-      background: linear-gradient(90deg, rgba(139, 92, 246, 0.2), rgba(168, 85, 247, 0.08));
-      border: 1px solid rgba(168, 85, 247, 0.45);
-      color: #e9d5ff;
+      background: linear-gradient(90deg, rgba(6, 182, 212, 0.18), rgba(16, 185, 129, 0.12));
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #a7f3d0;
       font-size: 0.88rem;
       font-weight: 700;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .pulse-dot {
-      width: 8px;
-      height: 8px;
+      width: 9px;
+      height: 9px;
       border-radius: 50%;
-      background: #c084fc;
-      box-shadow: 0 0 10px #c084fc;
+      background: #10b981;
+      box-shadow: 0 0 12px #10b981;
       animation: pulse 1.8s infinite;
     }
 
@@ -190,20 +189,30 @@
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4.2vw, 3.2rem);
+      font-size: clamp(1.9rem, 4vw, 3rem);
       font-weight: 900;
       line-height: 1.25;
-      margin-bottom: 16px;
-      background: linear-gradient(135deg, #ffffff 25%, #d8b4fe 65%, #9333ea 100%);
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #ffffff 20%, #67e8f9 60%, #10b981 100%);
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
+    .hero .en-subtitle {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      font-weight: 700;
+      color: #38bdf8;
+      letter-spacing: 0.6px;
+      margin-bottom: 16px;
+      direction: ltr;
+    }
+
     .hero p {
-      font-size: 1.08rem;
+      font-size: 1.05rem;
       color: var(--text-muted);
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto;
     }
 
@@ -212,12 +221,12 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 14px;
-      margin-bottom: 44px;
+      margin-bottom: 40px;
     }
 
     .rule-item {
-      background: rgba(15, 11, 30, 0.78);
-      border: 1px solid rgba(139, 92, 246, 0.25);
+      background: rgba(10, 18, 36, 0.82);
+      border: 1px solid rgba(6, 182, 212, 0.25);
       border-radius: 14px;
       padding: 14px 18px;
       display: flex;
@@ -226,16 +235,16 @@
     }
 
     .rule-icon {
-      width: 38px;
-      height: 38px;
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
-      background: rgba(139, 92, 246, 0.18);
-      border: 1px solid rgba(168, 85, 247, 0.4);
+      background: rgba(6, 182, 212, 0.14);
+      border: 1px solid rgba(6, 182, 212, 0.4);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      color: #d8b4fe;
+      color: #67e8f9;
       flex-shrink: 0;
       font-family: 'Space Grotesk', sans-serif;
     }
@@ -251,113 +260,162 @@
       color: var(--text-dim);
     }
 
-    /* Tracks Grid */
-    .tracks-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 28px;
-      margin-bottom: 48px;
-    }
-
-    .track-card {
+    /* Single Focused Main Challenge Card */
+    .challenge-showcase {
       position: relative;
-      background: var(--bg-card);
-      border: 1px solid var(--border-glow);
-      border-radius: 24px;
-      padding: 30px 28px;
-      backdrop-filter: blur(16px);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
-      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-cyber);
+      border-radius: 26px;
+      padding: 36px 34px;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65), 0 0 40px rgba(6, 182, 212, 0.08);
+      margin-bottom: 36px;
       overflow: hidden;
     }
 
-    .track-card::before {
+    .challenge-showcase::before {
       content: "";
       position: absolute;
       top: 0;
       left: 0;
       right: 0;
       height: 3px;
-      background: linear-gradient(90deg, transparent, #a855f7, #ffffff, #a855f7, transparent);
+      background: linear-gradient(90deg, transparent, #06b6d4, #10b981, #06b6d4, transparent);
     }
 
-    .track-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(168, 85, 247, 0.75);
-      box-shadow: 0 25px 60px rgba(139, 92, 246, 0.22);
-    }
-
-    .track-header {
+    .challenge-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
     }
 
-    .track-tag {
+    .tag-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .badge-tech {
       font-family: 'Space Grotesk', 'Cairo', sans-serif;
       font-size: 0.82rem;
       font-weight: 700;
       padding: 5px 14px;
       border-radius: 999px;
-      background: rgba(168, 85, 247, 0.18);
-      border: 1px solid rgba(168, 85, 247, 0.45);
-      color: #e9d5ff;
+      background: rgba(6, 182, 212, 0.16);
+      border: 1px solid rgba(6, 182, 212, 0.45);
+      color: #a5f3fc;
     }
 
-    .track-sdg {
-      font-size: 0.78rem;
-      color: var(--text-dim);
+    .badge-security {
+      font-family: 'Space Grotesk', 'Cairo', sans-serif;
+      font-size: 0.82rem;
       font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #a7f3d0;
     }
 
-    .track-card h2 {
-      font-size: 1.48rem;
+    .metric-pill {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      padding: 5px 14px;
+      border-radius: 999px;
+    }
+
+    .challenge-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .challenge-info h2 {
+      font-size: 1.65rem;
       font-weight: 800;
       color: var(--text-white);
-      margin-bottom: 12px;
-      line-height: 1.4;
+      margin-bottom: 6px;
     }
 
-    .track-desc {
+    .challenge-info .en-card-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #67e8f9;
+      margin-bottom: 14px;
+      direction: ltr;
+      text-align: right;
+    }
+
+    .challenge-info p {
       color: var(--text-muted);
-      font-size: 0.95rem;
+      font-size: 0.98rem;
       margin-bottom: 20px;
     }
 
-    .track-specs {
-      background: rgba(7, 5, 16, 0.65);
-      border: 1px solid rgba(139, 92, 246, 0.2);
-      border-radius: 14px;
-      padding: 14px 16px;
-      margin-bottom: 24px;
+    .specs-list {
+      background: rgba(3, 7, 18, 0.72);
+      border: 1px solid rgba(6, 182, 212, 0.22);
+      border-radius: 16px;
+      padding: 16px 20px;
       list-style: none;
     }
 
-    .track-specs li {
-      font-size: 0.88rem;
+    .specs-list li {
+      font-size: 0.9rem;
       color: #e2e8f0;
-      padding: 5px 0;
+      padding: 6px 0;
       display: flex;
       align-items: flex-start;
-      gap: 8px;
+      gap: 10px;
     }
 
-    .track-specs li::before {
-      content: "◆";
-      color: var(--purple-vivid);
-      font-size: 0.75rem;
-      margin-top: 3px;
+    .specs-list li::before {
+      content: "▸";
+      color: #10b981;
+      font-weight: 900;
+      font-size: 1rem;
     }
 
-    /* Action Buttons */
-    .btn-group {
+    .specs-list code {
+      background: rgba(6, 182, 212, 0.15);
+      color: #67e8f9;
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 0.85rem;
+    }
+
+    /* Action Panel */
+    .action-panel {
+      background: rgba(3, 7, 18, 0.78);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 20px;
+      padding: 26px 24px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 14px;
+    }
+
+    .action-panel h3 {
+      font-size: 1.08rem;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+
+    .action-panel p {
+      font-size: 0.85rem;
+      color: var(--text-dim);
+      margin-bottom: 6px;
     }
 
     .btn {
@@ -366,7 +424,7 @@
       justify-content: center;
       gap: 10px;
       width: 100%;
-      padding: 14px 20px;
+      padding: 15px 20px;
       border-radius: 14px;
       font-family: 'Cairo', sans-serif;
       font-size: 0.98rem;
@@ -374,37 +432,39 @@
       text-decoration: none;
       transition: all 0.25s ease;
       cursor: pointer;
+      text-align: center;
     }
 
     .btn-download {
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text-white);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(6, 182, 212, 0.12);
+      color: #a5f3fc;
+      border: 1px solid rgba(6, 182, 212, 0.5);
     }
 
     .btn-download:hover {
-      background: rgba(255, 255, 255, 0.14);
-      border-color: #ffffff;
-      transform: scale(1.01);
+      background: rgba(6, 182, 212, 0.24);
+      border-color: #67e8f9;
+      color: #ffffff;
+      transform: translateY(-2px);
     }
 
     .btn-submit {
-      background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+      background: linear-gradient(135deg, #0284c7 0%, #10b981 100%);
       color: #ffffff;
-      border: 1px solid rgba(216, 180, 254, 0.5);
-      box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4);
+      border: 1px solid rgba(167, 243, 208, 0.5);
+      box-shadow: 0 8px 25px rgba(16, 185, 129, 0.32);
     }
 
     .btn-submit:hover {
-      background: linear-gradient(135deg, #6d28d9 0%, #9333ea 100%);
-      box-shadow: 0 12px 32px rgba(168, 85, 247, 0.65);
-      transform: scale(1.01);
+      background: linear-gradient(135deg, #0369a1 0%, #059669 100%);
+      box-shadow: 0 12px 32px rgba(16, 185, 129, 0.52);
+      transform: translateY(-2px);
     }
 
-    /* Bonus & Submission Note */
+    /* Bonus Banner */
     .bonus-banner {
-      background: linear-gradient(135deg, rgba(76, 29, 149, 0.35), rgba(15, 11, 30, 0.85));
-      border: 1px solid rgba(168, 85, 247, 0.45);
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.16), rgba(10, 18, 36, 0.88));
+      border: 1px solid rgba(6, 182, 212, 0.4);
       border-radius: 18px;
       padding: 20px 26px;
       display: flex;
@@ -417,7 +477,7 @@
 
     .bonus-banner h3 {
       font-size: 1.05rem;
-      color: #f3e8ff;
+      color: #a5f3fc;
       margin-bottom: 4px;
     }
 
@@ -427,12 +487,12 @@
     }
 
     .bonus-pill {
-      background: #ffffff;
-      color: #070510;
+      background: linear-gradient(135deg, #67e8f9, #34d399);
+      color: #030712;
       font-family: 'Space Grotesk', 'Cairo', sans-serif;
       font-weight: 800;
       font-size: 0.85rem;
-      padding: 8px 16px;
+      padding: 8px 18px;
       border-radius: 999px;
       white-space: nowrap;
     }
@@ -440,17 +500,17 @@
     /* Footer */
     footer {
       text-align: center;
-      border-top: 1px solid rgba(139, 92, 246, 0.2);
+      border-top: 1px solid rgba(6, 182, 212, 0.22);
       padding-top: 24px;
       color: var(--text-dim);
       font-size: 0.88rem;
     }
 
     footer strong {
-      color: #e9d5ff;
+      color: #a5f3fc;
     }
 
-    @media (max-width: 880px) {
+    @media (max-width: 900px) {
       header.top-bar {
         flex-direction: column;
         text-align: center;
@@ -459,7 +519,7 @@
         justify-content: center;
         text-align: center;
       }
-      .tracks-grid {
+      .challenge-grid {
         grid-template-columns: 1fr;
       }
     }
@@ -482,7 +542,7 @@
         </div>
       </div>
 
-      <div class="center-badge">AI &amp; DATA HACKATHON</div>
+      <div class="center-badge">FINTECH AI CHALLENGE • 2026</div>
 
       <!-- Left Side (وزارة الشباب والرياضة - دائرة الرعاية العلمية) -->
       <div class="logo-box logo-left">
@@ -500,11 +560,12 @@
     <section class="hero">
       <div class="hero-pill">
         <span class="pulse-dot"></span>
-        <span>منصة التحديات الرسمية — هاكاثون اليوم الواحد</span>
+        <span>هاكاثون البيانات والذكاء الاصطناعي • الأربعاء 9 / 12 / 2026</span>
       </div>
-      <h1>هاكاثون البيانات والذكاء الاصطناعي</h1>
+      <h1>الكشف الذكي عن الاحتيال في الدفع الإلكتروني</h1>
+      <div class="en-subtitle">AI-Powered Electronic Payment Fraud Detection Challenge</div>
       <p>
-        اختر أحد المسارين أدناه، حمّل حزمة البيانات ودليل التحدي، قم بتنظيف البيانات وبناء نموذج الذكاء الاصطناعي الخاص بفريقك، ثم ارفع رابط مستودع <strong>GitHub</strong> عبر استمارة التسليم الرسمية.
+        قم بتحميل حزمة بيانات المعاملات المالية ودليل التحدي، نظّف البيانات وعالج عدم توازن الفئات (Imbalanced Data)، درّب نموذج الذكاء الاصطناعي الخاص بفريقك، ثم ارفع رابط مستودع <strong>GitHub</strong> عبر استمارة التسليم الرسمية.
       </p>
     </section>
 
@@ -527,85 +588,53 @@
       <div class="rule-item">
         <div class="rule-icon">03</div>
         <div>
-          <strong>تنظيف البيانات أولاً</strong>
-          <span>البيانات تحتوي قيماً مفقودة وشاذة مقصودة</span>
+          <strong>معالجة التشويش والتوازن</strong>
+          <span>تنظيف القيم الشاذة وموازنة فئة الاحتيال</span>
         </div>
       </div>
       <div class="rule-item">
-        <div class="rule-icon">+★</div>
+        <div class="rule-icon">F1</div>
         <div>
-          <strong>نقاط إضافية (Bonus)</strong>
-          <span>لبناء واجهة تفاعلية تعرض نتائج النموذج</span>
+          <strong>معيار التقييم الأساسي</strong>
+          <span>الاعتماد على F1-Score + نظافة الكود</span>
         </div>
       </div>
     </section>
 
-    <!-- Two Tracks Cards -->
-    <section class="tracks-grid">
-      <!-- Track 1: Environment & Sustainability -->
-      <article class="track-card">
-        <div>
-          <div class="track-header">
-            <span class="track-tag">TRACK 01 • المسار الأول</span>
-            <span class="track-sdg">البيئة والاستدامة (SDGs)</span>
-          </div>
-          <h2>التنبؤ بموجات الغبار وتدهور الغطاء النباتي في العراق</h2>
-          <p class="track-desc">
-            بناء نموذج ذكاء اصطناعي يتنبأ باحتمالية حدوث العواصف الترابية (Dust Storms) بناءً على المتغيرات المناخية ومؤشر الغطاء النباتي (NDVI) في المحافظات العراقية.
+    <!-- Focused Fraud Detection Challenge Card -->
+    <section class="challenge-showcase">
+      <div class="challenge-top">
+        <div class="tag-group">
+          <span class="badge-tech">FINTECH &amp; CYBERSECURITY</span>
+          <span class="badge-security">الأمن المالي والذكاء الاصطناعي</span>
+        </div>
+        <span class="metric-pill">Primary Metric: F1-Score (55%) + Code &amp; Docs (45%)</span>
+      </div>
+
+      <div class="challenge-grid">
+        <div class="challenge-info">
+          <h2>بناء نظام ذكي لحماية المعاملات المالية الرقمية</h2>
+          <div class="en-card-title">Smart Fraud Detection System for Digital Payment Gateways</div>
+          <p>
+            تطوير نموذج تصنيف ذكي يكتشف العمليات المالية المشبوهة والاحتيالية في أنظمة الدفع الإلكتروني، مع الحفاظ على دقة عالية لتقليل حظر المعاملات الطبيعية للعملاء (False Positives).
           </p>
-          <ul class="track-specs">
-            <li><strong>المحتويات:</strong> دليل المسار (PDF) + بيانات التدريب (Train) + بيانات الاختبار (Test).</li>
-            <li><strong>المطلوب:</strong> تنظيف البيانات، تدريب النموذج، وتوليد ملف التوقعات <code>predictions.csv</code>.</li>
-            <li><strong>التسليم:</strong> رفع رابط GitHub العام عبر استمارة المسار الأول.</li>
+          <ul class="specs-list">
+            <li><strong>حزمة الملفات:</strong> دليل التحدي (PDF) + بيانات التدريب (<code>Train</code>) + بيانات الاختبار (<code>Test</code>).</li>
+            <li><strong>المتطلبات البرمجية:</strong> تنظيف البيانات، موازنة الفئات (مثل SMOTE أو Class Weights)، وتوليد ملف التوقعات <code>predictions.csv</code>.</li>
+            <li><strong>آلية التسليم:</strong> رفع الكود (<code>.ipynb</code>) وملف التوقعات وملف <code>README.md</code> في مستودع GitHub عام وإرسال الرابط.</li>
           </ul>
         </div>
 
-        <div class="btn-group">
-          <a
-            href="https://drive.google.com/drive/folders/1QYcBAcKitEe5xae1F_O2YE-zG3IbN7Nb?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-download"
-          >
-            <span>⬇ تحميل ملفات المسار الأول (PDF + Datasets)</span>
-          </a>
-          <a
-            href="https://forms.gle/f6fkHGYW1uVedzME8"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-submit"
-          >
-            <span>🚀 Submit Your Solution — تسليم حل المسار الأول</span>
-          </a>
-        </div>
-      </article>
-
-      <!-- Track 2: Electronic Payment Fraud -->
-      <article class="track-card">
-        <div>
-          <div class="track-header">
-            <span class="track-tag">TRACK 02 • المسار الثاني</span>
-            <span class="track-sdg">الأمن المالي والتقنية المالية</span>
-          </div>
-          <h2>الكشف الذكي عن الاحتيال في الدفع الإلكتروني</h2>
-          <p class="track-desc">
-            تطوير نموذج تصنيف ذكي يكتشف العمليات المالية المشبوهة والاحتيالية في أنظمة الدفع الرقمي العراقية مع معالجة عدم توازن البيانات (Imbalanced Data).
-          </p>
-          <ul class="track-specs">
-            <li><strong>المحتويات:</strong> دليل المسار (PDF) + بيانات المعاملات (Train) + بيانات الاختبار (Test).</li>
-            <li><strong>المطلوب:</strong> معالجة القيم الشاذة، موازنة الفئات، وتوليد ملف التوقعات <code>predictions.csv</code>.</li>
-            <li><strong>التسليم:</strong> رفع رابط GitHub العام عبر استمارة المسار الثاني.</li>
-          </ul>
-        </div>
-
-        <div class="btn-group">
+        <div class="action-panel">
+          <h3>بوابة التحميل والتسليم الرسمية</h3>
+          <p>ابدأ بتحميل حزمة البيانات، وعند الانتهاء ارفع رابط مستودع فريقك:</p>
           <a
             href="https://drive.google.com/drive/folders/1DekCPkgTgCNOglkTXCQxsh6vMZlipBap?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             class="btn btn-download"
           >
-            <span>⬇ تحميل ملفات المسار الثاني (PDF + Datasets)</span>
+            <span>⬇ Download Challenge Files (PDF + Datasets)</span>
           </a>
           <a
             href="https://forms.gle/Mwo9uStPzjz14ffNA"
@@ -613,21 +642,21 @@
             rel="noopener noreferrer"
             class="btn btn-submit"
           >
-            <span>🚀 Submit Your Solution — تسليم حل المسار الثاني</span>
+            <span>🚀 Submit Solution — تسليم حل الفريق</span>
           </a>
         </div>
-      </article>
+      </div>
     </section>
 
     <!-- Bonus Section -->
     <section class="bonus-banner">
       <div>
-        <h3>✨ هل ترغب بالحصول على نقاط إضافية (Bonus Points)؟</h3>
+        <h3>✨ نقاط إضافية (+15% Bonus Points) للواجهات التفاعلية</h3>
         <p>
-          قم ببناء واجهة أمامية بسيطة أو تطبيق تفاعلي (مثل Streamlit أو Gradio أو صفحة ويب) يشرح نتائج فريقك ويتيح تجربة النموذج مباشرة، وأرفق رابطه في الاستمارة.
+          أنشئ واجهة أمامية أو لوحة مراقبة بسيطة (Streamlit / Gradio / Web App) تحاكي بوابة دفع وتفحص المعاملات المشبوهة مباشرة، وأرفق رابطها في الاستمارة.
         </p>
       </div>
-      <span class="bonus-pill">+ BONUS POINTS</span>
+      <span class="bonus-pill">+15% UI BONUS</span>
     </section>
 
     <!-- Footer -->
