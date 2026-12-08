@@ -366,33 +366,49 @@
       background: rgba(3, 7, 18, 0.72);
       border: 1px solid rgba(6, 182, 212, 0.22);
       border-radius: 16px;
-      padding: 16px 20px;
+      padding: 18px 22px;
       list-style: none;
     }
 
     .specs-list li {
-      font-size: 0.9rem;
+      position: relative;
+      padding-right: 22px;
+      margin-bottom: 12px;
+      font-size: 0.94rem;
+      line-height: 1.75;
       color: #e2e8f0;
-      padding: 6px 0;
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
+      text-align: right;
+    }
+
+    .specs-list li:last-child {
+      margin-bottom: 0;
     }
 
     .specs-list li::before {
       content: "▸";
+      position: absolute;
+      right: 0;
+      top: 0;
       color: #10b981;
       font-weight: 900;
-      font-size: 1rem;
+      font-size: 1.05rem;
+    }
+
+    .specs-list strong {
+      color: #67e8f9;
+      margin-left: 4px;
     }
 
     .specs-list code {
+      display: inline-block;
+      direction: ltr;
       background: rgba(6, 182, 212, 0.15);
       color: #67e8f9;
       padding: 1px 7px;
       border-radius: 6px;
       font-family: 'Space Grotesk', monospace;
       font-size: 0.85rem;
+      margin: 0 2px;
     }
 
     /* Action Panel */
@@ -619,9 +635,9 @@
             تطوير نموذج تصنيف ذكي يكتشف العمليات المالية المشبوهة والاحتيالية في أنظمة الدفع الإلكتروني، مع الحفاظ على دقة عالية لتقليل حظر المعاملات الطبيعية للعملاء (False Positives).
           </p>
           <ul class="specs-list">
-            <li><strong>حزمة الملفات:</strong> دليل التحدي (PDF) + بيانات التدريب (<code>Train</code>) + بيانات الاختبار (<code>Test</code>).</li>
-            <li><strong>المتطلبات البرمجية:</strong> تنظيف البيانات، موازنة الفئات (مثل SMOTE أو Class Weights)، وتوليد ملف التوقعات <code>predictions.csv</code>.</li>
-            <li><strong>آلية التسليم:</strong> رفع الكود (<code>.ipynb</code>) وملف التوقعات وملف <code>README.md</code> في مستودع GitHub عام وإرسال الرابط.</li>
+            <li><strong>حزمة الملفات:</strong> دليل التحدي <code>PDF</code> + بيانات التدريب <code>Train</code> + بيانات الاختبار <code>Test</code>.</li>
+            <li><strong>المتطلبات البرمجية:</strong> تنظيف البيانات، موازنة الفئات مثل <code>SMOTE</code> أو <code>Class Weights</code>، وتوليد ملف التوقعات <code>predictions.csv</code>.</li>
+            <li><strong>آلية التسليم:</strong> رفع ملف الكود <code>.ipynb</code> وملف التوقعات وملف <code>README.md</code> في مستودع <code>GitHub</code> عام وإرسال الرابط.</li>
           </ul>
         </div>
 
